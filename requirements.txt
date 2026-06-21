@@ -1,0 +1,26 @@
+# Core Framework & Orchestration
+langgraph
+langchain
+langchain-community
+langchain-google-genai
+pydantic
+python-dotenv
+
+# Data Extraction & Protocol Layer
+mcp
+beautifulsoup4
+requests
+
+# Specialized Deep Learning (Local Inference)
+torch
+transformers
+sentence-transformers
+
+# Database & Storage
+chromadb
+
+# Observability & MLOps
+wandb
+
+# UI Dashboard
+streamlit
